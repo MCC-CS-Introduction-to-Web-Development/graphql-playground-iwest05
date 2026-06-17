@@ -1,0 +1,8 @@
+query GetAlbumById($id: ID!) {
+  album(id: $id) {
+    __typename
+    id
+    title
+    name
+  }
+}

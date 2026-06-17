@@ -1,0 +1,8 @@
+query GetAllAlbums {
+  albums {
+    __typename
+    id
+    title
+    name
+  }
+}

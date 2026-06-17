@@ -1,0 +1,13 @@
+mutation CreateAlbum($title: String!, $name: String!) {
+  createAlbum(
+    input: {
+      title: $title
+      name: $name
+    }
+  ) {
+    __typename
+    id
+    title
+    name
+  }
+}
